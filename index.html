@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080c0e">
+  <meta name="description" content="Личный сайт monseroff. Проекты, эксперименты и технологии.">
+  <title>monseroff — личный сайт</title>
+  <link rel="icon" href="./assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#home">К содержанию</a>
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#home" aria-label="monseroff, на главную">
+        <span class="brand-icon" aria-hidden="true">&gt;_</span>
+        <span>monseroff<span class="accent">.</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Навигация по сайту">
+        <a href="#home" aria-current="location">Главная</a>
+        <a href="#work">Проекты</a>
+        <a href="#stack">Стек</a>
+        <a class="nav-contact" href="#contact">Контакты <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero shell" id="home" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> Личный сайт</p>
+        <p class="hero-greeting">Привет, я</p>
+        <h1 id="hero-title">monseroff<span class="hero-dot" aria-hidden="true">.</span></h1>
+        <p class="hero-description">Здесь я собираю свои проекты<br class="desktop-break"> и эксперименты.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#work">Смотреть проекты <span aria-hidden="true">↘</span></a>
+          <a class="button button-text" href="#stack">Мой стек <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-frame"></div>
+        <img class="hero-image" src="./assets/monogram.jpg" width="1100" height="1100" alt="" fetchpriority="high">
+      </div>
+      <a class="scroll-link" href="#work" aria-label="Прокрутить к проектам"><span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="shell section" id="work" aria-labelledby="work-title">
+      <div class="section-heading">
+        <h2 id="work-title"><span aria-hidden="true">/</span> Проекты</h2>
+      </div>
+
+      <article class="project-card">
+        <div class="project-art" aria-hidden="true">
+          <div class="project-window">
+            <div class="window-bar"><i></i><i></i><i></i></div>
+            <div class="window-content">
+              <span>Привет, я</span>
+              <strong>monseroff<b>.</b></strong>
+              <i class="window-line"></i>
+              <i class="window-button"></i>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-content">
+          <p class="project-type">Веб-сайт</p>
+          <h3>monseroff</h3>
+          <p>Личная страница с адаптивной вёрсткой, интерактивным фоном и подборкой проектов.</p>
+          <ul class="tags" aria-label="Технологии проекта">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+          <details class="project-details">
+            <summary>О проекте</summary>
+            <p>Фон отрисовывается на Canvas. Страница работает локально прямо из файла, а при включённом уменьшении движения частицы остаются неподвижными.</p>
+          </details>
+        </div>
+      </article>
+    </section>
+
+    <section class="shell section" id="stack" aria-labelledby="stack-title">
+      <div class="section-heading">
+        <h2 id="stack-title"><span aria-hidden="true">/</span> Стек</h2>
+        <p>Технологии этого сайта</p>
+      </div>
+      <div class="stack-grid">
+        <article class="stack-card">
+          <span class="stack-icon" aria-hidden="true">&lt;/&gt;</span>
+          <h3>HTML</h3>
+          <p>Структура страницы и навигация.</p>
+        </article>
+        <article class="stack-card">
+          <span class="stack-icon" aria-hidden="true">{ }</span>
+          <h3>CSS</h3>
+          <p>Адаптивная сетка, типографика и анимации.</p>
+        </article>
+        <article class="stack-card">
+          <span class="stack-icon" aria-hidden="true">JS</span>
+          <h3>JavaScript</h3>
+          <p>Частицы на Canvas, подсветка разделов и копирование ника.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="shell section contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="section-heading">
+        <h2 id="contact-title"><span aria-hidden="true">/</span> Контакты</h2>
+      </div>
+      <div class="contact-card">
+        <div>
+          <p class="project-type">Мой ник в соцсетях</p>
+          <p class="contact-handle" id="contact-handle">monseroff</p>
+        </div>
+        <div class="contact-action">
+          <button class="button button-secondary" id="copy-handle" type="button" hidden>
+            <span class="copy-icon" aria-hidden="true"></span>
+            <span id="copy-label">Скопировать ник</span>
+          </button>
+          <span class="sr-only" id="copy-status" role="status"></span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell site-footer">
+    <span>© 2026 monseroff</span>
+    <a href="#home">Наверх <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
